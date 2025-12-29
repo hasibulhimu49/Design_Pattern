@@ -1,4 +1,4 @@
-## 🧱 Design Pattern
+## 🧱 Design Pattern For BrainXNext
 
 Design patterns are divided into **three main categories** as per the *Gang of Four (GoF)* classification, plus **modern extensions** for concurrency and architecture.
 
