@@ -14,8 +14,6 @@ Design patterns are divided into **three main categories** as per the *Gang of F
 | **Abstract Factory** | Creates families of related objects without specifying their classes. | GUI toolkit for OS-specific buttons |
 | **Builder** | Builds complex objects step-by-step. | Building a computer or report generator |
 | **Prototype** | Clones existing objects to create new ones. | Game character duplication |
-| **Object Pool** *(extra)* | Manages a set of reusable objects. | Thread or connection pools |
-| **Dependency Injection** *(modern)* | Injects dependencies instead of creating them internally. | Spring, Angular DI systems |
 
 ---
 
@@ -31,7 +29,6 @@ Design patterns are divided into **three main categories** as per the *Gang of F
 | **Facade** | Simplifies complex subsystems behind a unified interface. | `JDBC`, REST APIs |
 | **Flyweight** | Minimizes memory by sharing data among similar objects. | Game objects (trees, bullets) |
 | **Proxy** | Controls access to another object. | Virtual proxy, lazy loading, caching |
-| **Private Class Data** *(extra)* | Restricts access to internal fields. | Immutable configurations |
 
 ---
 
@@ -40,34 +37,21 @@ Design patterns are divided into **three main categories** as per the *Gang of F
 
 | Pattern | Description | Example Use |
 |----------|--------------|--------------|
-| **Observer** | Defines a one-to-many dependency; when one object changes, others are notified. | Event listeners, GUIs |
 | **Strategy** | Defines interchangeable algorithms or behaviors. | Payment methods, sorting algorithms |
+| **Observer** | Defines a one-to-many dependency; when one object changes, others are notified. | Event listeners, GUIs |
 | **Command** | Encapsulates requests as objects. | Undo/redo systems |
-| **Chain of Responsibility** | Passes requests through a chain until one handles it. | Support ticket systems |
 | **State** | Alters object behavior when internal state changes. | Traffic light controller |
-| **Mediator** | Centralizes communication between components. | Chatroom system |
-| **Memento** | Captures and restores object state. | Game checkpoints |
 | **Template Method** | Defines an algorithm structure; subclasses redefine certain steps. | Data parsing, AI routines |
+| **Chain of Responsibility** | Passes requests through a chain until one handles it. | Support ticket systems |
+| **Mediator** | Centralizes communication between components. | Chatroom system |
 | **Iterator** | Provides a way to access elements sequentially. | Collections in Java/Python |
 | **Visitor** | Adds operations to existing structures without modifying them. | Compilers, document traversal |
+| **Memento** | Captures and restores object state. | Game checkpoints |
 | **Interpreter** | Defines a grammar and interprets sentences. | Expression evaluator, SQL engine |
-| **Null Object** *(extra)* | Provides a default no-op implementation instead of null. | Default logger |
 
 ---
 
-## 🔁 4. Concurrency Design Patterns *(Modern)*
-
-| Pattern | Description | Example Use |
-|----------|--------------|--------------|
-| **Thread Pool** | Manages a pool of reusable threads. | Java ExecutorService |
-| **Producer–Consumer** | Separates production and consumption of tasks. | Queues, pipelines |
-| **Future / Promise** | Represents an async computation result. | Async API calls |
-| **Reactor** | Handles asynchronous I/O. | Node.js event loop |
-| **Active Object** | Decouples method execution from invocation. | Background processing |
-
----
-
-## 🧬 5. SOLID Principles (Applied with Design Patterns)
+## 🧬 4. SOLID Principles (Applied with Design Patterns)
 > These principles ensure **clean, maintainable, and scalable** design.
 
 | Principle | Description | Related Patterns |
