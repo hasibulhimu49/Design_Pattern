@@ -1,81 +1,114 @@
-## 🧱 Design Pattern For BrainXNext
+# Complete Software Design Series (Bangla)
 
-Design patterns are divided into **three main categories** as per the *Gang of Four (GoF)* classification, plus **modern extensions** for concurrency and architecture.
+Welcome to the **Complete Software Design Series (Bangla)** by **BrainXNext**.
 
----
+This repository contains all the source code, examples, diagrams, and resources used throughout the Software Design course on YouTube. The course is designed to help students and developers understand software design concepts from the ground up using practical examples in Java.
 
-## 🎯 1. Creational Design Patterns
-> Focus on **object creation** mechanisms — making systems independent of how objects are created or combined.
+## 📚 Course Modules
 
-| Pattern | Description | Example Use |
-|----------|--------------|--------------|
-| **Singleton** | Ensures only one instance of a class exists globally. | Database connection, Logger |
-| **Factory Method** | Defines an interface for object creation, letting subclasses decide the type. | UI components factory |
-| **Abstract Factory** | Creates families of related objects without specifying their classes. | GUI toolkit for OS-specific buttons |
-| **Builder** | Builds complex objects step-by-step. | Building a computer or report generator |
-| **Prototype** | Clones existing objects to create new ones. | Game character duplication |
+### Module 1: Software Design Fundamentals
 
----
+* Introduction to Software Design
 
-## 🧩 2. Structural Design Patterns
-> Deal with **object composition** — how classes and objects are combined to form larger structures.
+### Module 2: Code Smells
 
-| Pattern | Description | Example Use |
-|----------|--------------|--------------|
-| **Adapter** | Converts one interface into another expected by the client. | Legacy API integration |
-| **Bridge** | Decouples abstraction from implementation. | Remote control and devices |
-| **Composite** | Treats individual and composite objects uniformly. | Folder-file hierarchy |
-| **Decorator** | Dynamically adds behavior to objects. | GUI components (scrollbars, borders) |
-| **Facade** | Simplifies complex subsystems behind a unified interface. | `JDBC`, REST APIs |
-| **Flyweight** | Minimizes memory by sharing data among similar objects. | Game objects (trees, bullets) |
-| **Proxy** | Controls access to another object. | Virtual proxy, lazy loading, caching |
+* Introduction to Code Smells
+* Basic Code Smells
+* Intermediate Code Smells
+* Advanced Code Smells
 
----
+### Module 3: SOLID Principles
 
-## ⚙️ 3. Behavioral Design Patterns
-> Concerned with **communication** and **responsibility assignment** between objects.
+* Introduction to SOLID
+* Single Responsibility Principle (SRP)
+* Open/Closed Principle (OCP)
+* Liskov Substitution Principle (LSP)
+* Interface Segregation Principle (ISP)
+* Dependency Inversion Principle (DIP)
 
-| Pattern | Description | Example Use |
-|----------|--------------|--------------|
-| **Strategy** | Defines interchangeable algorithms or behaviors. | Payment methods, sorting algorithms |
-| **Observer** | Defines a one-to-many dependency; when one object changes, others are notified. | Event listeners, GUIs |
-| **Command** | Encapsulates requests as objects. | Undo/redo systems |
-| **State** | Alters object behavior when internal state changes. | Traffic light controller |
-| **Template Method** | Defines an algorithm structure; subclasses redefine certain steps. | Data parsing, AI routines |
-| **Chain of Responsibility** | Passes requests through a chain until one handles it. | Support ticket systems |
-| **Mediator** | Centralizes communication between components. | Chatroom system |
-| **Iterator** | Provides a way to access elements sequentially. | Collections in Java/Python |
-| **Visitor** | Adds operations to existing structures without modifying them. | Compilers, document traversal |
-| **Memento** | Captures and restores object state. | Game checkpoints |
-| **Interpreter** | Defines a grammar and interprets sentences. | Expression evaluator, SQL engine |
+### Module 4: Creational Design Patterns
 
----
+* Singleton
+* Factory Method
+* Abstract Factory
+* Builder
+* Prototype
 
-## 🧬 4. SOLID Principles (Applied with Design Patterns)
-> These principles ensure **clean, maintainable, and scalable** design.
+### Module 5: Structural Design Patterns
 
-| Principle | Description | Related Patterns |
-|------------|--------------|------------------|
-| **S – Single Responsibility** | A class should have one reason to change. | Strategy, State |
-| **O – Open/Closed** | Open for extension, closed for modification. | Decorator, Factory |
-| **L – Liskov Substitution** | Subclasses should be replaceable by base class. | Bridge, Template Method |
-| **I – Interface Segregation** | Many specific interfaces are better than one large one. | Adapter, Facade |
-| **D – Dependency Inversion** | Depend on abstractions, not concretions. | Abstract Factory, Dependency Injection |
+* Adapter
+* Bridge
+* Composite
+* Decorator
+* Facade
+* Flyweight
+* Proxy
 
----
+### Module 6: Behavioral Design Patterns
 
-## 🧠 Refactoring & Code Smells
-> Detecting and improving bad design before it becomes technical debt.
+* Strategy
+* Observer
+* Command
+* Iterator
+* Mediator
+* Memento
+* State
+* Template Method
+* Visitor
+* Chain of Responsibility
+* Interpreter
 
-| Code Smell | Description | Refactoring Technique |
-|-------------|--------------|------------------------|
-| **Long Method** | Method does too much. | Extract Method |
-| **Large Class** | Class has too many responsibilities. | Extract Class |
-| **Feature Envy** | One class heavily uses another’s data. | Move Method |
-| **Data Clumps** | Same group of data appears together. | Introduce Parameter Object |
-| **Shotgun Surgery** | Small change affects many places. | Move Method / Class |
-| **Temporary Field** | Instance variables used occasionally. | Introduce Null Object |
-| **Inappropriate Intimacy** | Classes too dependent on each other. | Hide Delegate |
+## 📂 Repository Structure
 
----
+```text
+software-design-series/
+│
+├── Module-01-Software-Design-Fundamentals/
+├── Module-02-Code-Smells/
+├── Module-03-SOLID-Principles/
+├── Module-04-Creational-Design-Patterns/
+├── Module-05-Structural-Design-Patterns/
+├── Module-06-Behavioral-Design-Patterns/
+│
+├── README.md
+└── LICENSE
+```
 
+## 🎥 YouTube Playlist
+
+Complete Software Design Series (Bangla)
+
+https://www.youtube.com/playlist?list=PLDTNZw4CFvow
+
+## 💻 Technologies Used
+
+* Java
+* IntelliJ IDEA
+* Object-Oriented Programming (OOP)
+* SOLID Principles
+* Design Patterns
+* Clean Code
+
+## 🤝 Contributing
+
+Found an issue or have a suggestion? Feel free to open an issue or submit a pull request.
+
+## 🌐 Connect With Me
+
+**LinkedIn**
+https://www.linkedin.com/in/hasibulhimu49/
+
+**GitHub**
+https://github.com/hasibulhimu49
+
+**Portfolio**
+https://hasibul-dev-portfolio.vercel.app/
+
+**Facebook**
+https://www.facebook.com/share/14ezj4jAits/
+
+## ⭐ Support
+
+If you find this repository helpful, please consider giving it a ⭐ on GitHub and sharing the course with others.
+
+Happy Coding! 🚀
