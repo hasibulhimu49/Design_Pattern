@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Module-01-Software-Design-Fundamentals/Module-01-Software-Design-Fundamentals.iml" filepath="$PROJECT_DIR$/Module-01-Software-Design-Fundamentals/Module-01-Software-Design-Fundamentals.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module-02-Code-Smells/Module-02-Code-Smells.iml" filepath="$PROJECT_DIR$/Module-02-Code-Smells/Module-02-Code-Smells.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/software-design-series.iml" filepath="$PROJECT_DIR$/.idea/software-design-series.iml" />
+    </modules>
+  </component>
+</project>
