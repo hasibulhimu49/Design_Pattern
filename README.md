@@ -101,9 +101,6 @@ https://www.linkedin.com/in/hasibulhimu49/
 **GitHub**
 https://github.com/hasibulhimu49
 
-**Portfolio**
-https://hasibul-dev-portfolio.vercel.app/
-
 **Facebook**
 https://www.facebook.com/share/14ezj4jAits/
 
@@ -111,4 +108,4 @@ https://www.facebook.com/share/14ezj4jAits/
 
 If you find this repository helpful, please consider giving it a ⭐ on GitHub and sharing the course with others.
 
-Happy Coding! 🚀
+Happy Coding! 
