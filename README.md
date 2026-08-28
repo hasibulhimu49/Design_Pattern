@@ -16,6 +16,7 @@ This repository contains all the source code, examples, diagrams, and resources 
 * Basic Code Smells
 * Intermediate Code Smells
 * Advanced Code Smells
+* Bonus/Industry Code Smells
 
 ### Module 3: SOLID Principles
 
@@ -28,6 +29,7 @@ This repository contains all the source code, examples, diagrams, and resources 
 
 ### Module 4: Creational Design Patterns
 
+* Introduction to Design Pattern
 * Singleton
 * Factory Method
 * Abstract Factory
